@@ -93,17 +93,25 @@ ExpenseMate – Personal Expense Tracker 💰
  Dashboard
 
 
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/2b2d5e8b-aaf7-43aa-a713-356e29e6f4fa" />
+
 
  Transactions
 
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/51d81ad3-31d1-4192-a94b-1f063b2a0446" />
 
 
  Analytics
 
 
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/6fb22c0d-a1e4-4f62-98d6-7de005d48758" />
+
 
  Add Expense
 
+
+<img width="1365" height="767" alt="image" src="https://github.com/user-attachments/assets/3a0c8ec8-145c-472c-ad74-1d3339fcc258" />
 
 
 ⭐ If you find this project useful, consider giving it a star!
