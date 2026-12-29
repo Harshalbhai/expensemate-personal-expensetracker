@@ -86,5 +86,21 @@ ExpenseMate – Personal Expense Tracker 💰
   
   GitHub: https://github.com/Harshalbhai
 
-⭐ If you find this project useful, consider giving it a star!
 
+
+ 📸 Screenshots
+
+  Dashboard
+  ![Dashboard](dashboard.png)
+  
+  Transactions
+  ![Transactions](transactions.png)
+  
+   Analytics
+  ![Analytics](analytics.png)
+  
+   Add Expense
+  ![Add Expense](add-expense.png)
+
+
+⭐ If you find this project useful, consider giving it a star!
