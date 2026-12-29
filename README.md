@@ -88,19 +88,22 @@ ExpenseMate – Personal Expense Tracker 💰
 
 
 
- 📸 Screenshots
+  📸 Screenshots
 
-  Dashboard
-  ![Dashboard](dashboard.png)
-  
-  Transactions
-  ![Transactions](transactions.png)
-  
-   Analytics
-  ![Analytics](analytics.png)
-  
-   Add Expense
-  ![Add Expense](add-expense.png)
+ Dashboard
+
+
+
+ Transactions
+
+
+
+ Analytics
+
+
+
+ Add Expense
+
 
 
 ⭐ If you find this project useful, consider giving it a star!
