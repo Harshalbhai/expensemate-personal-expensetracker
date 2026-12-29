@@ -1,0 +1,3 @@
+export const Card=({title,children,className=''})=><section className={`panel ${className}`}>{title&&<h2 className="h6 fw-bold mb-3">{title}</h2>}{children}</section>;
+export const Empty=({text='No transactions yet. Add one to get started.'})=><p className="text-secondary text-center py-4 mb-0">{text}</p>;
+export const Confirm=({text,onYes,onNo})=><div className="overlay" role="dialog" aria-modal="true"><div className="panel confirm"><p>{text}</p><div className="d-flex gap-2 justify-content-end"><button className="btn btn-outline-secondary" onClick={onNo} autoFocus>Cancel</button><button className="btn btn-danger" onClick={onYes}>Delete</button></div></div></div>;
